@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subdomain Test | probe-sub</title>
+  <meta name="description" content="A static page confirming that the subdomain resolves and GitHub Pages serves content.">
+  <meta name="theme-color" content="#0f172a">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <span class="wordmark">probe-sub</span>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow reveal">Subdomain test</p>
+      <h1 id="hero-title" class="hero__title reveal" data-reveal-delay="100">Subdomain test: it works.</h1>
+      <p class="hero__lead reveal" data-reveal-delay="200">If you can read this, the subdomain resolves and GitHub Pages is serving this static page from the main branch.</p>
+      <p class="hero__host reveal" data-reveal-delay="300">Currently served from <strong id="hostname" data-hostname>detecting hostname...</strong></p>
+      <a class="cta reveal" data-reveal-delay="400" href="#details">Confirm it works</a>
+    </section>
+
+    <section id="details" class="details reveal" aria-labelledby="details-title">
+      <h2 id="details-title">What this page checks</h2>
+      <ul>
+        <li>DNS resolves to GitHub Pages</li>
+        <li>HTTPS content is served</li>
+        <li>Static assets load with no build step</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>probe-sub is a static page used only to verify subdomain hosting.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
